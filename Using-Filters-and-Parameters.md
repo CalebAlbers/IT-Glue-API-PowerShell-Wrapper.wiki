@@ -2,7 +2,7 @@
 
 When you run a command like `Get-ITGlueUsers`, you might want to see every user in your IT Glue account, or you might just want to get details about a specific user. In order to do that, you need to either filter your search, or add parameters that tell IT Glue's API what data to give you.
 
-Sticking with `Get-ITGlueUsers, the following parameters are supported:
+Sticking with `Get-ITGlueUsers`, the following parameters are supported:
 ```posh
     Get-ITGlueUsers [-filter_name <string>] [-filter_email <string>] [-filter_role_name {Administrator | Manager | Editor | Creator | Lite | Read-only}] [-sort {name | email | reputation | id | 
     created_at | updated-at | -name | -email | -reputation | -id | -created_at | -updated-at}] [-page_number <int>] [-page_size <int>] 
@@ -12,7 +12,7 @@ Let's look at each parameter in detail:
  - `-filter_name`
    - This parameter lets us filter for an exact name. For example, let's say that "Jane Doe" is the name of one of our IT Glue users. Running `Get-ITGlueUsers -filter_name "Jane Doe"` would return the details regarding Jane Doe's account.
  - `-filter_email`
-   - This parameter lets u filter for an exact match on an email. Let's assume Jane Doe's email is jdoe@example.com. Running `Get-ITGlueUsers -filter_email "jdoe@example.com"` would also return Jane's account details.
+   - This parameter lets you filter for an exact match on an email. Let's assume Jane Doe's email is jdoe@example.com. Running `Get-ITGlueUsers -filter_email "jdoe@example.com"` would also return Jane's account details.
  - `-filter_role_name`
    - Want to only view user accounts with Administrator privileges? This is your parameter. Try `Get-ITGlueUsers -filter_role_name "Administrator"`
    - Notice how this parameter had multiple options. The supported roles in IT Glue that you can filter by are:
