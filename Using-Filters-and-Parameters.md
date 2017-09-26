@@ -38,6 +38,10 @@ Let's look at each parameter in detail:
    - What if you want to get the first 75 users without looking at multiple pages? Specifying the number of results on a given page allows you to do that. Try `Get-ITGlueUsers -page_size "75"`
    - ⚠️ Setting large values for `-page_size` could take a long time to load or go over the maximum size that a single request will allow. Please use this parameter with caution.
 
+# How do I make complex queries using multiple parameters?
+
+The real power of parameters and filters comes from being able to make complex queries. Fortunately, that is easy! All you have to do is type one parameter after another when you call a function. For example, let's say that you want to return a list of the top `10` employees sorted by `reputation` that are set up with a `Creator` user role. That query combines a filter (user role), a sort (reputation), and a parameter (only the top 10). You could find that data by running `Get-ITGlueUsers -filter_role_name "Creator" -sort "Reputation" -page_size "10"`. Try it out!
+
 # What parameters are supported?
 
 You can find the parameters that any command offers by utilizing PowerShell's built in `Get-Help <function name>` cmdlet. For example, try running `Get-Help Get-ITGlueUsers`.
