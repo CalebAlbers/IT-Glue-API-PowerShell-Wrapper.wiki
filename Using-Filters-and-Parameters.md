@@ -24,7 +24,13 @@ Let's look at each parameter in detail:
         - Read-Only
  - `-sort`
    - Sometimes pre-sorting the output IT Glue gives can save us time, especially when we only want to see what accounts were recently updated, or group output by alphabetical order. The `-sort` parameter lets you specify what to sort the output by.
-   - Notice that there are options for this. You can sort by 'name', 'email', 'reputation', 'id', 'created_at', 'updated-at'
+   - Notice that there are options for this. You can sort by:
+        - Name
+        - Email
+        - Reputation
+        - ID
+        - Created_at
+        - Updated_at
    - You can inverse the sorting order by prefixing a dash [`-`] to any of the sort options, such as `Get-ITGlueUsers -sort "-name"`, which will return users in reverse alphabetical order.
  - `-page_number`
    - IT Glue outputs up to 50 results on a "page" by default. If you have 65 users, you will have to specify `Get-ITGlueUsers -page_number "2"` to view the latter 15 users.
